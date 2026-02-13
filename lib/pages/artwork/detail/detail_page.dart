@@ -478,8 +478,10 @@ class _ArtWorksDetailSubPageState extends BasePageState<ArtWorksDetailSubPage>
           // 简介
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 4.0),
-            child: HtmlWidget(
-              detail.caption,
+            child: SelectionArea(
+              child: HtmlWidget(
+                detail.caption,
+              ),
             ),
           ),
           // 标签列的标题
